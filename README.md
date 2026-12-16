@@ -1,16 +1,27 @@
- # React + Vite
+# Make-Up Examination System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A role-based frontend web application built with React and Vite to digitize college make-up exam workflows for Students, Faculty, and Exam Cell Admins.
 
-Currently, two official plugins are available:
+**Live Demo:** [yathaarthag.github.io/makeup-exam-system](https://yathaarthag.github.io/makeup-exam-system/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Key Features
+- **Role-Based Dashboards:** Separate views and actions for Students, Faculty, and Exam Cell Admins.
+- **Application & Approval Workflow:** Students can submit make-up exam requests, while Faculty and Admins can review and update application statuses.
+- **Client-Side Persistence:** Uses browser `localStorage` to retain submitted requests and status updates across page reloads.
 
-## React Compiler
+## Demo Login Credentials
+Use these built-in prototype accounts to test each role:
+- **Student:** `24UCC150`
+- **Faculty:** `FAC042`
+- **Exam Cell Admin:** `EC01`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
+- **Frontend:** React, Vite, JavaScript, CSS
+- **Deployment:** GitHub Pages (`gh-pages`)
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
+```bash
+git clone [https://github.com/YathaarthAg/makeup-exam-system.git](https://github.com/YathaarthAg/makeup-exam-system.git)
+cd makeup-exam-system
+npm install
+npm run dev
